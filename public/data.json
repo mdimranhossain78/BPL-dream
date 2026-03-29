@@ -1,0 +1,304 @@
+[
+  {
+    "playerName": "Virat Kohli",
+    "playerCountry": "India",
+    "playerRating": 9.8,
+    "battingStyle": "Right-hand bat",
+    "bowlingStyle": "Right-arm medium",
+    "playerType": "Batsman",
+    "playerPrice": 1500000,
+    "playerImage": "https://media.assettype.com/outlookindia/2025-01-12/safm5j26/shakib-al-hasan-X-file.jpg?w=801&auto=format%2Ccompress&fit=max&format=webp&dpr=1.0"
+  },
+  {
+    "playerName": "Babar Azam",
+    "playerCountry": "Pakistan",
+    "playerRating": 9.7,
+    "battingStyle": "Right-hand bat",
+    "bowlingStyle": "Right-arm offbreak",
+    "playerType": "Batsman",
+    "playerPrice": 1400000,
+    "playerImage": "https://media.assettype.com/outlookindia/2025-01-12/safm5j26/shakib-al-hasan-X-file.jpg?w=801&auto=format%2Ccompress&fit=max&format=webp&dpr=1.0"
+  },
+  {
+    "playerName": "Joe Root",
+    "playerCountry": "England",
+    "playerRating": 9.5,
+    "battingStyle": "Right-hand bat",
+    "bowlingStyle": "Right-arm offbreak",
+    "playerType": "Batsman",
+    "playerPrice": 1300000,
+    "playerImage": "https://media.assettype.com/outlookindia/2025-01-12/safm5j26/shakib-al-hasan-X-file.jpg?w=801&auto=format%2Ccompress&fit=max&format=webp&dpr=1.0"
+  },
+  {
+    "playerName": "Steve Smith",
+    "playerCountry": "Australia",
+    "playerRating": 9.6,
+    "battingStyle": "Right-hand bat",
+    "bowlingStyle": "Right-arm legbreak",
+    "playerType": "Batsman",
+    "playerPrice": 1350000,
+    "playerImage": "https://media.assettype.com/outlookindia/2025-01-12/safm5j26/shakib-al-hasan-X-file.jpg?w=801&auto=format%2Ccompress&fit=max&format=webp&dpr=1.0"
+  },
+  {
+    "playerName": "Kane Williamson",
+    "playerCountry": "New Zealand",
+    "playerRating": 9.4,
+    "battingStyle": "Right-hand bat",
+    "bowlingStyle": "Right-arm offbreak",
+    "playerType": "Batsman",
+    "playerPrice": 1250000,
+    "playerImage": "https://media.assettype.com/outlookindia/2025-01-12/safm5j26/shakib-al-hasan-X-file.jpg?w=801&auto=format%2Ccompress&fit=max&format=webp&dpr=1.0"
+  },
+  {
+    "playerName": "Rohit Sharma",
+    "playerCountry": "India",
+    "playerRating": 9.3,
+    "battingStyle": "Right-hand bat",
+    "bowlingStyle": "Right-arm offbreak",
+    "playerType": "Batsman",
+    "playerPrice": 1200000,
+    "playerImage": "https://media.assettype.com/outlookindia/2025-01-12/safm5j26/shakib-al-hasan-X-file.jpg?w=801&auto=format%2Ccompress&fit=max&format=webp&dpr=1.0"
+  },
+  {
+    "playerName": "David Warner",
+    "playerCountry": "Australia",
+    "playerRating": 9.2,
+    "battingStyle": "Left-hand bat",
+    "bowlingStyle": "Right-arm legbreak",
+    "playerType": "Batsman",
+    "playerPrice": 1150000,
+    "playerImage": "https://media.assettype.com/outlookindia/2025-01-12/safm5j26/shakib-al-hasan-X-file.jpg?w=801&auto=format%2Ccompress&fit=max&format=webp&dpr=1.0"
+  },
+  {
+    "playerName": "Shakib Al Hasan",
+    "playerCountry": "Bangladesh",
+    "playerRating": 9.4,
+    "battingStyle": "Left-hand bat",
+    "bowlingStyle": "Left-arm orthodox",
+    "playerType": "All-rounder",
+    "playerPrice": 1100000,
+    "playerImage": "https://media.assettype.com/outlookindia/2025-01-12/safm5j26/shakib-al-hasan-X-file.jpg?w=801&auto=format%2Ccompress&fit=max&format=webp&dpr=1.0"
+  },
+  {
+    "playerName": "Ben Stokes",
+    "playerCountry": "England",
+    "playerRating": 9.3,
+    "battingStyle": "Left-hand bat",
+    "bowlingStyle": "Right-arm fast-medium",
+    "playerType": "All-rounder",
+    "playerPrice": 1250000,
+    "playerImage": "https://media.assettype.com/outlookindia/2025-01-12/safm5j26/shakib-al-hasan-X-file.jpg?w=801&auto=format%2Ccompress&fit=max&format=webp&dpr=1.0"
+  },
+  {
+    "playerName": "Jos Buttler",
+    "playerCountry": "England",
+    "playerRating": 9.1,
+    "battingStyle": "Right-hand bat",
+    "bowlingStyle": "None",
+    "playerType": "Wicketkeeper",
+    "playerPrice": 1000000,
+    "playerImage": "https://media.assettype.com/outlookindia/2025-01-12/safm5j26/shakib-al-hasan-X-file.jpg?w=801&auto=format%2Ccompress&fit=max&format=webp&dpr=1.0"
+  },
+
+  {
+    "playerName": "KL Rahul",
+    "playerCountry": "India",
+    "playerRating": 9.0,
+    "battingStyle": "Right-hand bat",
+    "bowlingStyle": "Right-arm medium",
+    "playerType": "Wicketkeeper",
+    "playerPrice": 950000,
+    "playerImage": "https://media.assettype.com/outlookindia/2025-01-12/safm5j26/shakib-al-hasan-X-file.jpg?w=801&auto=format%2Ccompress&fit=max&format=webp&dpr=1.0"
+  },
+  {
+    "playerName": "Hardik Pandya",
+    "playerCountry": "India",
+    "playerRating": 9.1,
+    "battingStyle": "Right-hand bat",
+    "bowlingStyle": "Right-arm fast-medium",
+    "playerType": "All-rounder",
+    "playerPrice": 1050000,
+    "playerImage": "https://media.assettype.com/outlookindia/2025-01-12/safm5j26/shakib-al-hasan-X-file.jpg?w=801&auto=format%2Ccompress&fit=max&format=webp&dpr=1.0"
+  },
+  {
+    "playerName": "Jasprit Bumrah",
+    "playerCountry": "India",
+    "playerRating": 9.6,
+    "battingStyle": "Right-hand bat",
+    "bowlingStyle": "Right-arm fast",
+    "playerType": "Bowler",
+    "playerPrice": 1400000,
+    "playerImage": "https://media.assettype.com/outlookindia/2025-01-12/safm5j26/shakib-al-hasan-X-file.jpg?w=801&auto=format%2Ccompress&fit=max&format=webp&dpr=1.0"
+  },
+  {
+    "playerName": "Trent Boult",
+    "playerCountry": "New Zealand",
+    "playerRating": 9.2,
+    "battingStyle": "Right-hand bat",
+    "bowlingStyle": "Left-arm fast-medium",
+    "playerType": "Bowler",
+    "playerPrice": 1100000,
+    "playerImage": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Trent_Boult.jpg"
+  },
+  {
+    "playerName": "Kagiso Rabada",
+    "playerCountry": "South Africa",
+    "playerRating": 9.4,
+    "battingStyle": "Left-hand bat",
+    "bowlingStyle": "Right-arm fast",
+    "playerType": "Bowler",
+    "playerPrice": 1200000,
+    "playerImage": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Kagiso_Rabada.jpg"
+  },
+  {
+    "playerName": "Quinton de Kock",
+    "playerCountry": "South Africa",
+    "playerRating": 9.0,
+    "battingStyle": "Left-hand bat",
+    "bowlingStyle": "None",
+    "playerType": "Wicketkeeper",
+    "playerPrice": 950000,
+    "playerImage": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Quinton_de_Kock.jpg"
+  },
+  {
+    "playerName": "Faf du Plessis",
+    "playerCountry": "South Africa",
+    "playerRating": 8.9,
+    "battingStyle": "Right-hand bat",
+    "bowlingStyle": "Right-arm legbreak",
+    "playerType": "Batsman",
+    "playerPrice": 900000,
+    "playerImage": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Faf_du_Plessis.jpg"
+  },
+  {
+    "playerName": "Glenn Maxwell",
+    "playerCountry": "Australia",
+    "playerRating": 9.1,
+    "battingStyle": "Right-hand bat",
+    "bowlingStyle": "Right-arm offbreak",
+    "playerType": "All-rounder",
+    "playerPrice": 1000000,
+    "playerImage": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Glenn_Maxwell.jpg"
+  },
+  {
+    "playerName": "Mitchell Starc",
+    "playerCountry": "Australia",
+    "playerRating": 9.3,
+    "battingStyle": "Left-hand bat",
+    "bowlingStyle": "Left-arm fast",
+    "playerType": "Bowler",
+    "playerPrice": 1150000,
+    "playerImage": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Mitchell_Starc.jpg"
+  },
+  {
+    "playerName": "Pat Cummins",
+    "playerCountry": "Australia",
+    "playerRating": 9.4,
+    "battingStyle": "Right-hand bat",
+    "bowlingStyle": "Right-arm fast",
+    "playerType": "Bowler",
+    "playerPrice": 1200000,
+    "playerImage": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Pat_Cummins.jpg"
+  },
+
+  {
+    "playerName": "Shaheen Afridi",
+    "playerCountry": "Pakistan",
+    "playerRating": 9.3,
+    "battingStyle": "Left-hand bat",
+    "bowlingStyle": "Left-arm fast",
+    "playerType": "Bowler",
+    "playerPrice": 1100000,
+    "playerImage": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Shaheen_Afridi.jpg"
+  },
+  {
+    "playerName": "Mohammad Rizwan",
+    "playerCountry": "Pakistan",
+    "playerRating": 9.1,
+    "battingStyle": "Right-hand bat",
+    "bowlingStyle": "None",
+    "playerType": "Wicketkeeper",
+    "playerPrice": 950000,
+    "playerImage": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Mohammad_Rizwan.jpg"
+  },
+  {
+    "playerName": "Mustafizur Rahman",
+    "playerCountry": "Bangladesh",
+    "playerRating": 8.9,
+    "battingStyle": "Left-hand bat",
+    "bowlingStyle": "Left-arm fast-medium",
+    "playerType": "Bowler",
+    "playerPrice": 850000,
+    "playerImage": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Mustafizur_Rahman.jpg"
+  },
+  {
+    "playerName": "Liton Das",
+    "playerCountry": "Bangladesh",
+    "playerRating": 8.8,
+    "battingStyle": "Right-hand bat",
+    "bowlingStyle": "None",
+    "playerType": "Wicketkeeper",
+    "playerPrice": 800000,
+    "playerImage": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Liton_Das.jpg"
+  },
+  {
+    "playerName": "Tamim Iqbal",
+    "playerCountry": "Bangladesh",
+    "playerRating": 8.9,
+    "battingStyle": "Left-hand bat",
+    "bowlingStyle": "None",
+    "playerType": "Batsman",
+    "playerPrice": 850000,
+    "playerImage": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Tamim_Iqbal.jpg"
+  },
+  {
+    "playerName": "Andre Russell",
+    "playerCountry": "West Indies",
+    "playerRating": 9.2,
+    "battingStyle": "Right-hand bat",
+    "bowlingStyle": "Right-arm fast",
+    "playerType": "All-rounder",
+    "playerPrice": 1100000,
+    "playerImage": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Andre_Russell.jpg"
+  },
+  {
+    "playerName": "Chris Gayle",
+    "playerCountry": "West Indies",
+    "playerRating": 9.0,
+    "battingStyle": "Left-hand bat",
+    "bowlingStyle": "Right-arm offbreak",
+    "playerType": "Batsman",
+    "playerPrice": 950000,
+    "playerImage": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Chris_Gayle.jpg"
+  },
+  {
+    "playerName": "Nicholas Pooran",
+    "playerCountry": "West Indies",
+    "playerRating": 8.9,
+    "battingStyle": "Left-hand bat",
+    "bowlingStyle": "None",
+    "playerType": "Wicketkeeper",
+    "playerPrice": 850000,
+    "playerImage": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Nicholas_Pooran.jpg"
+  },
+  {
+    "playerName": "Rashid Khan",
+    "playerCountry": "Afghanistan",
+    "playerRating": 9.5,
+    "battingStyle": "Right-hand bat",
+    "bowlingStyle": "Right-arm legbreak",
+    "playerType": "Bowler",
+    "playerPrice": 1300000,
+    "playerImage": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Rashid_Khan.jpg"
+  },
+  {
+    "playerName": "Mujeeb Ur Rahman",
+    "playerCountry": "Afghanistan",
+    "playerRating": 8.8,
+    "battingStyle": "Right-hand bat",
+    "bowlingStyle": "Right-arm offbreak",
+    "playerType": "Bowler",
+    "playerPrice": 800000,
+    "playerImage": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Mujeeb_Ur_Rahman.jpg"
+  }
+]
